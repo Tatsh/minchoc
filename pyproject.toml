@@ -235,6 +235,7 @@ max-statements = 100
 extra-paths = ["./.stubs"]
 
 [tool.uv]
+constraint-dependencies = ["roman<5.3"]
 default-groups = "all"
 exclude-newer = "1 week"
 
