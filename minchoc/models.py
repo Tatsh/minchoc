@@ -111,9 +111,9 @@ class NugetUser(models.Model):
 
 
 def post_save_receiver(
-        sender: AbstractUser,  # ruff:ignore[unused-function-argument]
+        sender: AbstractUser,  # ruff:ignore[unused-function-parameter]
         instance: AbstractUser,
-        **kwargs: Any) -> None:  # ruff:ignore[unused-function-argument]
+        **kwargs: Any) -> None:  # ruff:ignore[unused-function-parameter]
     """Create a ``NugetUser`` when a new user is saved."""
     if not NugetUser._default_manager.filter(base=instance).exists():
         nuget_user = NugetUser()

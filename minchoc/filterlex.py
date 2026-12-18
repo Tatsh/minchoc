@@ -1,5 +1,5 @@
 """Lexer."""
-# ruff:file-ignore[triple-single-quotes, missing-trailing-period, mixed-case-variable-in-global-scope]
+# ruff:file-ignore[unconventional-docstring-quotes, docstring-summary-without-period, mixed-case-variable-in-global-scope]
 from __future__ import annotations
 
 from typing import Any

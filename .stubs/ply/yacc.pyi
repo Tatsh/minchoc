@@ -52,7 +52,7 @@ class YaccProduction:
 class Parser:
     def parse(
             self,
-            input: str,  # ruff: ignore[builtin-argument-shadowing]
+            input: str,  # ruff: ignore[builtin-parameter-shadowing]
             debug: bool = ...) -> Any:
         ...
 

@@ -1,5 +1,5 @@
 """Parser."""
-# ruff:file-ignore[missing-blank-line-after-summary, over-indentation, new-line-after-last-paragraph, missing-trailing-period, first-word-uncapitalized]
+# ruff:file-ignore[incorrect-blank-line-after-docstring-summary, over-indented-docstring-line, missing-newline-after-last-docstring-paragraph, docstring-summary-without-period, docstring-starts-with-lowercase-letter]
 from __future__ import annotations
 
 from typing import TYPE_CHECKING, Any, Literal, cast
@@ -69,7 +69,7 @@ def p_expression_op(p: yacc.YaccProduction) -> None:
     """expression : expression OR expression
                   | expression AND expression
                   | expression NE expression
-                  | expression EQ expression"""  # ruff:ignore[docstring-missing-exception]
+                  | expression EQ expression"""  # ruff:ignore[undocumented-raised-exception]
     setup_p0(p)
     a: Q
     b: Q | str
